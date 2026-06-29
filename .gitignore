@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+
+.pytest_cache/
+.streamlit/secrets.toml
+
+data/cache/
+outputs/
+
+.env
+.venv/
+venv/
+env/
+
+*.log
+~$*.docx
+TechAnalyizng.docx
